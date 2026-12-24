@@ -59,7 +59,7 @@ The Power BI report contains three pages with interactive slicers for year, mont
 
 ### Customers and Products
 
-![Customer and Product Dashboard](results/customer_product_dashboard.png)
+![Customer and Product Dashboard](results/customer_products_dashboard.png)
 
 ### Operations and Customer Satisfaction
 
